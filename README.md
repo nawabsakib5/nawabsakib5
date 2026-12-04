@@ -39,4 +39,3 @@ class Sakib:
 
     def say_hi(self):
         return "Let's build secure, scalable & high-performance applications 🚀"
-eita k sevabe sundor kore sajiye daw,
